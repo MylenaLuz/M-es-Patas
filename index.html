@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mães & Patas — Adoção com Amor</title>
+
+  <!-- Fontes fofas -->
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./styles.css" />
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <!-- Cabeçalho -->
+  <header class="site-header">
+    <div class="container header-wrap">
+      <h1 class="logo">Mães & Patas</h1>
+      <nav class="nav">
+        <a href="#sobre">Sobre</a>
+        <a href="#galeria">Pets</a>
+        <a href="#adocao">Adoção</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <button id="themeToggle" class="chip" aria-label="Alternar tema">🌙/☀️</button>
+    </div>
+  </header>
+
+  <!-- Hero / Landing -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <h2 class="hero-title">Adoção com carinho, lares com amor</h2>
+      <p class="hero-sub">
+        Resgatamos, cuidamos e encontramos famílias para cães e gatos. Conheça nossos peludinhos e
+        faça parte dessa história.
+      </p>
+      <a class="btn cta" href="#galeria">Conhecer os pets</a>
+    </div>
+  </section>
+
+  <!-- Sobre a ONG -->
+  <section id="sobre" class="section">
+    <div class="container">
+      <h3 class="section-title">Sobre a Mães & Patas</h3>
+      <div class="sobre-grid">
+        <img class="sobre-img" src="./assets/imagem-principal.jpg" alt="cão e gato juntos">
+        <div class="sobre-texto">
+          <p>
+            Somos uma ONG independente que atua com <strong>resgate responsável</strong>, cuidados veterinários
+            e <strong>adoção consciente</strong>. Acreditamos que cada pet merece um lar cheio de afeto.
+          </p>
+          <p>
+            Graças a doações e voluntários, promovemos feiras, castrações e orientações para tutores.
+            Adotar é um gesto de amor que transforma duas vidas: a sua e a do pet. 💛
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Galeria de Pets -->
+  <main id="galeria" class="section">
+    <div class="container">
+      <h3 class="section-title">Conheça nossos pets</h3>
+      <p class="muted">Clique para ampliar a foto ou toque em “Adotar” para iniciar o processo.</p>
+
+      <div class="grid">
+        <!-- Cada card: imagem (miniatura + data-full), nome, idade, descrição, botão Adotar -->
+        <article class="card item">
+          <img loading="lazy"
+               src="https://images.unsplash.com/photo-1525253013412-55c1a69a5738?w=600&q=80&auto=format&fit=crop"
+               data-full="https://images.unsplash.com/photo-1525253013412-55c1a69a5738?w=1600&q=80&auto=format&fit=crop"
+               alt="Cachorrinho caramelo com bandana"
+               data-nome="Bento" data-idade="2 anos" data-desc="Dócil e brincalhão, ama passeios.">
+          <div class="card-body">
+            <h4 class="card-title">Bento <span class="idade">• 2 anos</span></h4>
+            <p class="card-text">Dócil e brincalhão, ama passeios.</p>
+            <div class="card-actions">
+              <button class="btn-outline ver">Ver foto</button>
+              <button class="btn adotar">Adotar</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card item">
+          <img loading="lazy"
+               src="https://images.unsplash.com/photo-1518791841217-8f162f1e1131?w=600&q=80&auto=format&fit=crop"
+               data-full="https://images.unsplash.com/photo-1518791841217-8f162f1e1131?w=1600&q=80&auto=format&fit=crop"
+               alt="Gatinha branca e laranja em cobertor"
+               data-nome="Luna" data-idade="1 ano" data-desc="Carinhosa e curiosa, se adapta fácil.">
+          <div class="card-body">
+            <h4 class="card-title">Luna <span class="idade">• 1 ano</span></h4>
+            <p class="card-text">Carinhosa e curiosa, se adapta fácil.</p>
+            <div class="card-actions">
+              <button class="btn-outline ver">Ver foto</button>
+              <button class="btn adotar">Adotar</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card item">
+          <img loading="lazy"
+               src="https://images.unsplash.com/photo-1543852786-1cf6624b9987?w=600&q=80&auto=format&fit=crop"
+               data-full="https://images.unsplash.com/photo-1543852786-1cf6624b9987?w=1600&q=80&auto=format&fit=crop"
+               alt="Gato preto com olhos brilhantes"
+               data-nome="Tico" data-idade="3 anos" data-desc="Calmo, perfeito para apartamento.">
+          <div class="card-body">
+            <h4 class="card-title">Tico <span class="idade">• 3 anos</span></h4>
+            <p class="card-text">Calmo, perfeito para apartamento.</p>
+            <div class="card-actions">
+              <button class="btn-outline ver">Ver foto</button>
+              <button class="btn adotar">Adotar</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card item">
+          <img loading="lazy"
+               src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?w=600&q=80&auto=format&fit=crop"
+               data-full="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?w=1600&q=80&auto=format&fit=crop"
+               alt="Cachorra sorridente ao ar livre"
+               data-nome="Amora" data-idade="2 anos" data-desc="Energética, ama correr e brincar.">
+          <div class="card-body">
+            <h4 class="card-title">Amora <span class="idade">• 2 anos</span></h4>
+            <p class="card-text">Energética, ama correr e brincar.</p>
+            <div class="card-actions">
+              <button class="btn-outline ver">Ver foto</button>
+              <button class="btn adotar">Adotar</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card item">
+          <img loading="lazy"
+               src="https://images.unsplash.com/photo-1720711075956-ed5cc10f4510?q=80&w=387&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+               data-full="https://images.unsplash.com/photo-1720711075956-ed5cc10f4510?q=80&w=387&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+               alt="Gatinho cinza curioso"
+               data-nome="Mika" data-idade="6 meses" data-desc="Filhote esperto e sociável.">
+          <div class="card-body">
+            <h4 class="card-title">Mika <span class="idade">• 6 meses</span></h4>
+            <p class="card-text">Filhote esperto e sociável.</p>
+            <div class="card-actions">
+              <button class="btn-outline ver">Ver foto</button>
+              <button class="btn adotar">Adotar</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card item">
+          <img loading="lazy"
+               src="https://images.unsplash.com/photo-1537151608828-ea2b11777ee8?q=80&w=394&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+               data-full="https://images.unsplash.com/photo-1537151608828-ea2b11777ee8?q=80&w=394&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+               alt="Cachorrinho olhando para a câmera"
+               data-nome="Zeca" data-idade="1 ano e meio" data-desc="Leal, se dá bem com crianças.">
+          <div class="card-body">
+            <h4 class="card-title">Zeca <span class="idade">• 1 ano e meio</span></h4>
+            <p class="card-text">Leal, se dá bem com crianças.</p>
+            <div class="card-actions">
+              <button class="btn-outline ver">Ver foto</button>
+              <button class="btn adotar">Adotar</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <!-- Modal de imagem -->
+  <div id="lightbox" class="modal-backdrop" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Visualização da imagem">
+    <button class="modal-close" aria-label="Fechar">✕</button>
+    <button class="modal-nav prev" aria-label="Imagem anterior">←</button>
+    <img id="modalImg" alt="" />
+    <div id="modalCaption" class="modal-caption" aria-live="polite"></div>
+    <button class="modal-nav next" aria-label="Próxima imagem">→</button>
+  </div>
+
+  <!-- Formulário de Adoção -->
+  <section id="adocao" class="section">
+    <div class="container">
+      <h3 class="section-title">Formulário de adoção</h3>
+      <p class="muted">Preencha seus dados. Entraremos em contato com as próximas etapas.</p>
+
+      <form id="formAdocao" class="form" autocomplete="on">
+        <div class="grid-form">
+          <div class="field">
+            <label for="pet">Pet escolhido</label>
+            <input id="pet" name="pet" type="text" readonly placeholder="Selecione no botão 'Adotar' do card" required>
+          </div>
+
+          <div class="field">
+            <label for="nome">Seu nome</label>
+            <input id="nome" name="nome" type="text" required>
+          </div>
+
+          <div class="field">
+            <label for="email">E-mail</label>
+            <input id="email" name="email" type="email" required>
+          </div>
+
+          <div class="field">
+            <label for="telefone">Telefone</label>
+            <input id="telefone" name="telefone" type="tel" placeholder="+55 (xx) xxxxx-xxxx">
+          </div>
+
+          <div class="field">
+            <label for="moradia">Tipo de moradia</label>
+            <select id="moradia" name="moradia" required>
+              <option value="">Selecione…</option>
+              <option>Apartamento</option>
+              <option>Casa com quintal</option>
+              <option>Casa sem quintal</option>
+              <option>Outros</option>
+            </select>
+          </div>
+
+          <div class="field full">
+            <label for="mensagem">Mensagem</label>
+            <textarea id="mensagem" name="mensagem" rows="5" placeholder="Fale um pouco sobre você e por que quer adotar." required></textarea>
+          </div>
+
+          <div class="field check full">
+            <label>
+              <input id="termos" type="checkbox" required>
+              Confirmo que li e aceito os termos de adoção responsável.
+            </label>
+          </div>
+        </div>
+
+        <button type="submit" class="btn">Enviar interesse</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Contato -->
+  <footer id="contato" class="site-footer">
+    <div class="container">
+      <h3 class="section-title">Contato</h3>
+      <ul class="contact-list">
+        <li><a href="mailto:contato@maesepatas.org">contato@maesepatas.org</a></li>
+        <li><a href="tel:+5599999999999">+55 (99) 99999-9999</a></li>
+        <li><a href="https://instagram.com/maesepatas" target="_blank" rel="noopener">@maesepatas</a></li>
+        <li><a href="https://maps.app.goo.gl/" target="_blank" rel="noopener">Rua Doces Sonhos, 123 — Jardim do Bem</a></li>
+      </ul>
+      <p class="copy">© <span id="ano"></span> Mães & Patas — ONG de Adoção</p>
+    </div>
+  </footer>
+
+  <!-- Modal de confirmação de envio (vidro) -->
+  <div id="confirmModal" class="modal-backdrop" aria-hidden="true">
+    <div class="modal">
+      <h4>Confirmar envio</h4>
+      <p>Confirmar o envio do seu interesse de adoção para a equipe da ONG?</p>
+      <div class="modal-actions">
+        <button id="cancelBtn" class="btn-outline">Cancelar</button>
+        <button id="confirmBtn" class="btn">Sim, enviar</button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
